@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.env
+dist/
+build/
+.idea/
+*.log
+
+# 数据集（几 GB 的 CSV 和 ZIP）
+data/
+outputs/
+results/
